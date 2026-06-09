@@ -1,0 +1,19 @@
+{
+  "short_name": "せいび日本語",
+  "description": "自動車・トラック整備士のための日本語自習アプリ",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef2f6",
+  "theme_color": "#1d6fb8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "name": "සෙයිබි නිහොන්ගෝ (整備日本語)",
+  "lang": "si"
+}
